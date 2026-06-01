@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ithamraju Ojeswani | AI & Data Analytics Portfolio</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Portfolio of Ithamraju Ojeswani - Data Analyst & AI Full Stack Developer. Developing intelligent systems through data analytics, machine learning, and full-stack engineering.">
+    <meta name="keywords" content="Ithamraju Ojeswani, Data Analyst, AI Full Stack Developer, Machine Learning, Python, FastAPI, Power BI, Portfolio, B.Tech IT">
+    <meta name="author" content="Ithamraju Ojeswani">
+    
+    <!-- Social Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ithamraju Ojeswani | AI & Data Analytics Portfolio">
+    <meta property="og:description" content="SaaS-style portfolio of Ithamraju Ojeswani. Explore projects in natural language processing, predictive analytics, and interactive dashboard systems.">
+    <meta property="og:image" content="assets/profile.png">
+    
+    <!-- Google Fonts (Inter + Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome & Lucide Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+    
+    <!-- Ambient Glow Backdrops -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#overview" class="nav-brand">
+                <span class="brand-logo"><i data-lucide="terminal"></i></span>
+                <span class="brand-text">I. OJESWANI<span class="brand-dot"></span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#overview" class="nav-link active">Overview</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle interface theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light" style="display: none;"></i>
+                </button>
+                <a href="https://drive.google.com/file/d/18vtBoZlAanMWB4HHAZejjz_i9TJnbeD5/view?usp=sharing" target="_blank" class="btn btn-primary btn-sm btn-nav">
+                    <i data-lucide="download"></i> Resume
+                </a>
+                <button class="menu-toggle" id="menu-toggle-btn" aria-label="Open navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        
+        <!-- ==========================================
+             1. HERO SECTION (OVERVIEW)
+             ========================================== -->
+        <section class="section hero-section" id="overview">
+            <div class="grid grid-cols-2 gap-40 align-center sm-grid-cols-1">
+                <!-- Hero Content -->
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="pulse-emerald"></span> Available for Opportunities
+                    </div>
+                    <h1 class="hero-title">Ithamraju Ojeswani</h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typewriter-text" id="typewriter"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        "Transforming Data into Intelligence and Building AI-Powered Digital Solutions."
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i data-lucide="layout-grid"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i data-lucide="mail"></i> Contact Me
+                        </a>
+                        <a href="https://drive.google.com/file/d/18vtBoZlAanMWB4HHAZejjz_i9TJnbeD5/view?usp=sharing" target="_blank" class="btn btn-ghost" aria-label="Download resume">
+                            <i data-lucide="file-down"></i> Resume PDF
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Widget Panel -->
+                <div class="hero-widget-panel">
+                    <div class="widget-card profile-widget">
+                        <div class="profile-frame">
+                            <img src="assets/profile.png" alt="Ithamraju Ojeswani" class="profile-img">
+                            <div class="profile-blur-glow"></div>
+                        </div>
+                        
+                        <!-- Mini KPI Stats overlay -->
+                        <div class="stats-badge-grid">
+                            <div class="stat-badge-item">
+                                <span class="stat-num counter" data-target="8.5">0.0</span>
+                                <span class="stat-lbl">CGPA</span>
+                            </div>
+                            <div class="stat-badge-item">
+                                <span class="stat-num counter" data-target="2">0</span>
+                                <span class="stat-lbl">AI Projects</span>
+                            </div>
+                            <div class="stat-badge-item">
+                                <span class="stat-num counter" data-target="3">0</span>
+                                <span class="stat-lbl">Intern Months</span>
+                            </div>
+                            <div class="stat-badge-item">
+                                <span class="stat-num counter" data-target="4">0</span>
+                                <span class="stat-lbl">Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             2. ABOUT SECTION
+             ========================================== -->
+        <section class="section about-section scroll-reveal" id="about">
+            <div class="section-header">
+                <span class="section-tag">01 / Profile Node</span>
+                <h3 class="section-heading">Building Intelligent Systems with Data & AI</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-24 sm-grid-cols-1">
+                <!-- Objectives / Profile Details -->
+                <div class="widget-card col-span-2 glass-card">
+                    <h4>Professional Statement</h4>
+                    <p class="about-pitch">
+                        Bridging the analytical power of Data Science with robust Full Stack engineering methodologies to craft highly performant, automated, and intelligent applications.
+                    </p>
+                    <p class="about-text">
+                        As a motivated software engineer and analyst, I specialize in building end-to-end solutions: from querying complex datasets and training machine learning classification pipelines to developing lightweight microservices in FastAPI/Flask and rendering responsive web user interfaces.
+                    </p>
+                    
+                    <div class="about-objective-block">
+                        <h5>Career Objective</h5>
+                        <p>
+                            To secure a challenging role in an innovative AI/Data Analytics team where I can apply my statistics foundations, Python automation libraries, and web-development stack to construct next-generation products that make data actionable.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Quick Focus Area Deck -->
+                <div class="widget-card col-span-1 glass-card focus-area-deck">
+                    <h4>Core Core Focus Areas</h4>
+                    <ul class="focus-list">
+                        <li>
+                            <span class="focus-icon icon-cyan"><i data-lucide="bar-chart-3"></i></span>
+                            <div class="focus-details">
+                                <h6>Data Analytics</h6>
+                                <p>Extracting trends, SQL query tuning, and reports rendering.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="focus-icon icon-purple"><i data-lucide="cpu"></i></span>
+                            <div class="focus-details">
+                                <h6>Machine Learning</h6>
+                                <p>Training classification networks and optimizing model accuracy.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="focus-icon icon-amber"><i data-lucide="binary"></i></span>
+                            <div class="focus-details">
+                                <h6>AI Applications</h6>
+                                <p>Implementing Natural Language Processing tools & vector layers.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="focus-icon icon-emerald"><i data-lucide="globe"></i></span>
+                            <div class="focus-details">
+                                <h6>Full Stack Dev</h6>
+                                <p>Developing performant microservices and clean responsive pages.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. SKILLS DASHBOARD
+             ========================================== -->
+        <section class="section skills-section scroll-reveal" id="skills">
+            <div class="section-header">
+                <span class="section-tag">02 / Competency Matrix</span>
+                <h3 class="section-heading">Skills Analytics Center</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-24 sm-grid-cols-1 align-center">
+                <!-- Skill Chart Canvas Widget -->
+                <div class="widget-card col-span-1 glass-card radar-chart-widget">
+                    <h4>Skill Vector Map</h4>
+                    <p class="text-xs text-muted mb-20">Multidimensional distribution showing competency ratings.</p>
+                    <div class="radar-chart-container">
+                        <canvas id="skillsRadarChart"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Skill Categories & Progress Cards -->
+                <div class="col-span-2 grid grid-cols-2 gap-20 xs-grid-cols-1">
+                    <!-- Programming languages -->
+                    <div class="widget-card skill-cat-card">
+                        <h5><i data-lucide="code-2" class="text-cyan"></i> Programming</h5>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Python</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>SQL</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Java / C</span>
+                                <span>74%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 74%;"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Web & Backend Development -->
+                    <div class="widget-card skill-cat-card">
+                        <h5><i data-lucide="server" class="text-purple"></i> Web & Backend</h5>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>FastAPI / Flask</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>HTML5 / CSS3</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>JavaScript</span>
+                                <span>78%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 78%;"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Data Analytics -->
+                    <div class="widget-card skill-cat-card">
+                        <h5><i data-lucide="bar-chart-2" class="text-amber"></i> Data Analytics</h5>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Power BI / Tableau</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Pandas & NumPy</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Matplotlib / Seaborn</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- AI & Machine Learning -->
+                    <div class="widget-card skill-cat-card">
+                        <h5><i data-lucide="brain-circuit" class="text-emerald"></i> AI / ML & Tools</h5>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Machine Learning</span>
+                                <span>86%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 86%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Natural Language Processing</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-meta">
+                                <span>Git & GitHub / MongoDB</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 82%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. FEATURED PROJECTS
+             ========================================== -->
+        <section class="section projects-section scroll-reveal" id="projects">
+            <div class="section-header">
+                <span class="section-tag">03 / Applied Systems</span>
+                <h3 class="section-heading">Featured Engineering Projects</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-24 sm-grid-cols-1">
+                <!-- Project 1 Card -->
+                <div class="widget-card project-card glass-card">
+                    <div class="project-card-header">
+                        <div class="project-cat">NLP Application</div>
+                        <a href="https://github.com/ojeswini1205" target="_blank" class="project-github-link" aria-label="GitHub Repository"><i data-lucide="github"></i></a>
+                    </div>
+                    <h4 class="project-title">Smart Notes Generator Using AI</h4>
+                    <p class="project-desc">
+                        An AI-powered study assistant designed to optimize student revision cycles. The platform reads raw academic files and processes the text using Natural Language Processing (NLP) models to automatically generate bulleted summaries, interactive flashcards, and custom revision MCQs.
+                    </p>
+                    
+                    <div class="project-features-list">
+                        <span><i data-lucide="check" class="text-cyan"></i> Summary Generation</span>
+                        <span><i data-lucide="check" class="text-cyan"></i> Flashcard Creation</span>
+                        <span><i data-lucide="check" class="text-cyan"></i> MCQ Generator</span>
+                        <span><i data-lucide="check" class="text-cyan"></i> NLP Preprocessing</span>
+                    </div>
+                    
+                    <div class="project-tag-row">
+                        <span class="proj-tag">Python</span>
+                        <span class="proj-tag">NLP</span>
+                        <span class="proj-tag">HTML5</span>
+                        <span class="proj-tag">CSS3</span>
+                        <span class="proj-tag">JavaScript</span>
+                    </div>
+                </div>
+                
+                <!-- Project 2 Card -->
+                <div class="widget-card project-card glass-card">
+                    <div class="project-card-header">
+                        <div class="project-cat">Machine Learning</div>
+                        <a href="https://github.com/ojeswini1205" target="_blank" class="project-github-link" aria-label="GitHub Repository"><i data-lucide="github"></i></a>
+                    </div>
+                    <h4 class="project-title">EduPredict – Student Performance Prediction</h4>
+                    <p class="project-desc">
+                        An intelligent predictive classification platform designed to monitor academic progress. Using historical grades and behavioral logs, the system trains an XGBoost classifier to categorize student performance risks, generating custom study plans and visual dashboard tracking.
+                    </p>
+                    
+                    <div class="project-achievements-row">
+                        <div class="proj-kpi-item">
+                            <span class="kpi-val text-emerald">95.4%</span>
+                            <span class="kpi-lbl">Accuracy</span>
+                        </div>
+                        <div class="proj-kpi-item">
+                            <span class="kpi-val text-cyan">XGBoost</span>
+                            <span class="kpi-lbl">Classifier Model</span>
+                        </div>
+                        <div class="proj-kpi-item">
+                            <span class="kpi-val text-purple">Interactive</span>
+                            <span class="kpi-lbl">Study Advice Logs</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-tag-row">
+                        <span class="proj-tag">Python</span>
+                        <span class="proj-tag">FastAPI</span>
+                        <span class="proj-tag">React.js</span>
+                        <span class="proj-tag">Scikit-Learn</span>
+                        <span class="proj-tag">XGBoost</span>
+                        <span class="proj-tag">Pandas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. EXPERIENCE SECTION
+             ========================================== -->
+        <section class="section experience-section scroll-reveal" id="experience">
+            <div class="section-header">
+                <span class="section-tag">04 / Chronology Node</span>
+                <h3 class="section-heading">Timeline & Education</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-24 sm-grid-cols-1">
+                <!-- Experience Timeline Panel -->
+                <div class="col-span-2">
+                    <h4 class="timeline-title-main"><i data-lucide="briefcase" class="text-cyan"></i> Experience History</h4>
+                    
+                    <div class="experience-timeline">
+                        <div class="timeline-block">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-meta">
+                                <span class="timeline-time">2026 (3 Months)</span>
+                                <span class="timeline-role">Junior Analyst Intern</span>
+                            </div>
+                            <div class="widget-card timeline-widget-card glass-card">
+                                <h5>Vangrove Tech Private Ltd</h5>
+                                <p class="text-xs text-muted mb-12">Role: Data Analytics and Reporting Division</p>
+                                
+                                <ul class="timeline-points">
+                                    <li>Conducted quantitative data analysis to identify operational bottleneck trends.</li>
+                                    <li>Automated file processing scripts in Python, reducing data cleaning durations.</li>
+                                    <li>Constructed interactive Tableau / Power BI reports for executive board insight review.</li>
+                                    <li>Formulated SQL query routines to organize unstructured customer data tables.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Education Card Panel -->
+                <div class="col-span-1">
+                    <h4 class="timeline-title-main"><i data-lucide="graduation-cap" class="text-purple"></i> Academic Log</h4>
+                    
+                    <div class="widget-card academic-card glass-card">
+                        <div class="academic-header">
+                            <span class="acad-tag">B.Tech IT</span>
+                            <span class="acad-year">Class of 2026</span>
+                        </div>
+                        <h5>Vasireddy Venkatadri Institute of Technology</h5>
+                        <p class="acad-major text-muted">Branch: Information Technology</p>
+                        
+                        <div class="academic-stats mt-20">
+                            <div class="acad-stat-box">
+                                <span class="stat-big text-cyan">8.5</span>
+                                <span class="stat-small">Cumulative CGPA</span>
+                            </div>
+                            <div class="acad-stat-box">
+                                <span class="stat-big text-purple">1st Class</span>
+                                <span class="stat-small">Academic Standing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. CERTIFICATIONS
+             ========================================== -->
+        <section class="section certifications-section scroll-reveal" id="certifications">
+            <div class="section-header">
+                <span class="section-tag">05 / Accreditations</span>
+                <h3 class="section-heading">Verified Certifications</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-4 gap-16 sm-grid-cols-2 xs-grid-cols-1">
+                <!-- Certificate 1 -->
+                <div class="widget-card cert-widget-card glass-card">
+                    <div class="cert-verify-badge">
+                        <i data-lucide="shield-check" class="text-cyan"></i> Verified
+                    </div>
+                    <div class="cert-decor-icon"><i data-lucide="database"></i></div>
+                    <h5>SQL and Relational Databases 101</h5>
+                    <p class="cert-issuer">Cognitive Class</p>
+                </div>
+                
+                <!-- Certificate 2 -->
+                <div class="widget-card cert-widget-card glass-card">
+                    <div class="cert-verify-badge">
+                        <i data-lucide="shield-check" class="text-purple"></i> Verified
+                    </div>
+                    <div class="cert-decor-icon"><i data-lucide="cpu"></i></div>
+                    <h5>Introduction to Generative AI Studio</h5>
+                    <p class="cert-issuer">SkillUp</p>
+                </div>
+                
+                <!-- Certificate 3 -->
+                <div class="widget-card cert-widget-card glass-card">
+                    <div class="cert-verify-badge">
+                        <i data-lucide="shield-check" class="text-emerald"></i> Verified
+                    </div>
+                    <div class="cert-decor-icon"><i data-lucide="lock"></i></div>
+                    <h5>Zero Trust Cloud Security Virtual Internship</h5>
+                    <p class="cert-issuer">Zscaler</p>
+                </div>
+                
+                <!-- Certificate 4 -->
+                <div class="widget-card cert-widget-card glass-card">
+                    <div class="cert-verify-badge">
+                        <i data-lucide="shield-check" class="text-amber"></i> Verified
+                    </div>
+                    <div class="cert-decor-icon"><i data-lucide="network"></i></div>
+                    <h5>AI-ML Virtual Internship</h5>
+                    <p class="cert-issuer">Eduskills</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. ACHIEVEMENTS SECTION (KPI SUMMARY)
+             ========================================== -->
+        <section class="section achievements-section scroll-reveal" id="achievements">
+            <div class="section-header">
+                <span class="section-tag">06 / Performance Indicators</span>
+                <h3 class="section-heading">Key Statistics & Achievements</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-5 gap-16 sm-grid-cols-3 xs-grid-cols-1">
+                <!-- KPI 1 -->
+                <div class="widget-card kpi-card glass-card text-center">
+                    <div class="kpi-decor-circle"><i data-lucide="award"></i></div>
+                    <div class="kpi-number counter" data-target="8.5">0.0</div>
+                    <div class="kpi-title">B.Tech CGPA</div>
+                </div>
+                <!-- KPI 2 -->
+                <div class="widget-card kpi-card glass-card text-center">
+                    <div class="kpi-decor-circle"><i data-lucide="percent"></i></div>
+                    <div class="kpi-number counter" data-target="95.4">0.0</div>
+                    <div class="kpi-title">ML Model Accuracy</div>
+                </div>
+                <!-- KPI 3 -->
+                <div class="widget-card kpi-card glass-card text-center">
+                    <div class="kpi-decor-circle"><i data-lucide="code"></i></div>
+                    <div class="kpi-number counter" data-target="2">0</div>
+                    <div class="kpi-title">Featured Projects</div>
+                </div>
+                <!-- KPI 4 -->
+                <div class="widget-card kpi-card glass-card text-center">
+                    <div class="kpi-decor-circle"><i data-lucide="shield-check"></i></div>
+                    <div class="kpi-number counter" data-target="4">0</div>
+                    <div class="kpi-title">Certifications</div>
+                </div>
+                <!-- KPI 5 -->
+                <div class="widget-card kpi-card glass-card text-center">
+                    <div class="kpi-decor-circle"><i data-lucide="calendar"></i></div>
+                    <div class="kpi-number counter" data-target="3">0</div>
+                    <div class="kpi-title">Internship Months</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             8. CONTACT SECTION
+             ========================================== -->
+        <section class="section contact-section scroll-reveal" id="contact">
+            <div class="section-header">
+                <span class="section-tag">07 / Communications</span>
+                <h3 class="section-heading">Contact Workspace</h3>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-24 sm-grid-cols-1">
+                <!-- Info cards column -->
+                <div class="col-span-1 grid gap-16">
+                    <!-- Email Card -->
+                    <div class="widget-card contact-info-card glass-card">
+                        <div class="contact-info-header">
+                            <span class="c-info-icon icon-cyan"><i data-lucide="mail"></i></span>
+                            <h5>Email Gateway</h5>
+                        </div>
+                        <p class="c-info-val"><a href="mailto:iojeswini@gmail.com">iojeswini@gmail.com</a></p>
+                        <p class="text-xs text-muted mt-4">Inboxes monitored daily</p>
+                    </div>
+                    
+                    <!-- Phone Card -->
+                    <div class="widget-card contact-info-card glass-card">
+                        <div class="contact-info-header">
+                            <span class="c-info-icon icon-purple"><i data-lucide="smartphone"></i></span>
+                            <h5>Mobile Contact</h5>
+                        </div>
+                        <p class="c-info-val"><a href="tel:+916303720995">+91 6303720995</a></p>
+                        <p class="text-xs text-muted mt-4">Mon to Sat: 9 AM - 6 PM</p>
+                    </div>
+                    
+                    <!-- Social Node Card -->
+                    <div class="widget-card contact-info-card glass-card">
+                        <div class="contact-info-header">
+                            <span class="c-info-icon icon-amber"><i data-lucide="link"></i></span>
+                            <h5>External Directories</h5>
+                        </div>
+                        <div class="contact-social-row">
+                            <a href="https://github.com/ojeswini1205" target="_blank" class="social-node-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/ithamraju-ojeswani-25b99a269" target="_blank" class="social-node-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form Panel -->
+                <div class="widget-card col-span-2 glass-card contact-form-widget">
+                    <h4>Direct Messaging Link</h4>
+                    <p class="text-xs text-muted mb-20">Transmit credentials or inquiries directly to my mailbox.</p>
+                    
+                    <form class="contact-dispatch-form" id="contact-dispatch-form">
+                        <div class="grid grid-cols-2 gap-20 xs-grid-cols-1">
+                            <div class="form-input-container">
+                                <input type="text" id="sender-name" required placeholder=" " class="form-field">
+                                <label for="sender-name" class="form-field-label">Your Name</label>
+                            </div>
+                            <div class="form-input-container">
+                                <input type="email" id="sender-email" required placeholder=" " class="form-field">
+                                <label for="sender-email" class="form-field-label">Email Address</label>
+                            </div>
+                        </div>
+                        <div class="form-input-container mt-20">
+                            <input type="text" id="msg-subject" required placeholder=" " class="form-field">
+                            <label for="msg-subject" class="form-field-label">Subject</label>
+                        </div>
+                        <div class="form-input-container mt-20">
+                            <textarea id="msg-body" required placeholder=" " class="form-field form-textbox" rows="6"></textarea>
+                            <label for="msg-body" class="form-field-label">Message Payload</label>
+                        </div>
+                        
+                        <div class="feedback-alert" id="dispatch-feedback">
+                            <!-- Alert logs appended here -->
+                        </div>
+                        
+                        <div class="form-action-row mt-20">
+                            <button type="submit" class="btn btn-primary" id="dispatch-submit">
+                                <i data-lucide="send"></i> Transmit Logs
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-copy">Designed and Developed by Ithamraju Ojeswani</p>
+            <div class="footer-meta">
+                <span class="meta-item"><i data-lucide="shield"></i> Secure HTTPS Connection</span>
+                <span class="meta-item"><i data-lucide="clock"></i> System Active v1.1</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS CDN Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Core Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
